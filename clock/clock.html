@@ -1,0 +1,63 @@
+<div class="page">
+  <div class="clock">
+    <div class="top">
+      <span class="date" id="date"></span>
+      <span class="ampm" id="ampm"></span>
+      <span class="choices" id="choices">
+        <button id="sound" type="button"></button>
+        <button id="repeat" type="button"></button>
+      </span>
+    </div>
+
+    <div class="digits" id="digits">
+      <div class="group"><svg id="g0" viewBox="-12 -12 246 204" aria-hidden="true"></svg>
+        <div class="under"><button class="step" data-unit="h" data-by="-1" type="button" aria-label="Hour down">&minus;</button>
+          <span>Hours</span>
+          <button class="step" data-unit="h" data-by="1" type="button" aria-label="Hour up">+</button></div></div>
+      <svg class="colon" viewBox="0 -12 24 204" aria-hidden="true"><circle cx="12" cy="62" r="8"/><circle cx="12" cy="118" r="8"/></svg>
+      <div class="group"><svg id="g1" viewBox="-12 -12 246 204" aria-hidden="true"></svg>
+        <div class="under"><button class="step" data-unit="m" data-by="-1" type="button" aria-label="Minute down">&minus;</button>
+          <span>Minutes</span>
+          <button class="step" data-unit="m" data-by="1" type="button" aria-label="Minute up">+</button></div></div>
+      <svg class="colon second" viewBox="0 -12 24 204" aria-hidden="true"><circle cx="12" cy="62" r="8"/><circle cx="12" cy="118" r="8"/></svg>
+      <div class="group seconds"><svg id="g2" viewBox="-12 -12 246 204" aria-hidden="true"></svg>
+        <div class="under"><span>Seconds</span></div></div>
+      <div class="group half" id="half-group"><div class="big" id="half-text"></div>
+        <div class="under"><button id="half" type="button">AM / PM</button></div></div>
+    </div>
+    <div class="reader" id="reader" role="status"></div>
+
+    <div class="marks" id="marks" aria-hidden="true"></div>
+    <p class="note" id="note"></p>
+
+    <div class="buttons" id="main-buttons">
+      <button id="theme" type="button"></button>
+      <button id="alarm" type="button"></button>
+      <button id="hours" type="button"></button>
+      <button id="share" type="button">Share</button>
+    </div>
+    <div class="buttons" id="setting-buttons">
+      <button id="cancel" type="button">Cancel</button>
+      <button id="off" type="button">Turn alarm off</button>
+      <button id="save" type="button">Save alarm</button>
+    </div>
+    <div class="buttons" id="ringing-buttons">
+      <button id="snooze" type="button"></button>
+      <button id="stop" type="button">Stop alarm</button>
+    </div>
+    <p class="credit" id="credit"></p>
+  </div>
+
+  <dialog id="share-box" aria-labelledby="share-title">
+    <h2 id="share-title">Share this clock</h2>
+    <p id="share-help">Anyone with the link can use it. There is nothing to install.</p>
+    <div class="links">
+      <a id="email" target="_blank" rel="noopener">Email</a>
+      <a id="text" target="_blank" rel="noopener">Text message</a>
+      <button id="copy" type="button">Copy link</button>
+      <button id="more" type="button">More apps</button>
+    </div>
+    <input id="link" readonly aria-label="Link to this clock">
+    <button id="close-share" type="button">Close</button>
+  </dialog>
+</div>
